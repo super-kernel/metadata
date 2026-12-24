@@ -110,7 +110,7 @@ bool(true)
 
 ## 文档
 
-开发者文档用完整示例介绍每一种查找、生成的文件及其分发方式、元数据的发布，以及各种错误及其消息：[SuperKernel Metadata](https://github.com/super-kernel/.github/blob/main/docs/components/metadata.zh-CN.md)。
+开发者文档用完整示例介绍每一种查找、生成的文件及其分发方式、元数据的发布，以及各种错误及其消息：[SuperKernel Metadata](https://github.com/super-kernel/.github/blob/main/docs/zh-CN/components/metadata.md)。
 
 ## 许可证
 

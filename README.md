@@ -110,7 +110,7 @@ bool(true)
 
 ## Documentation
 
-The developer documentation describes every lookup with complete examples, the generated files and how to ship them, publishing metadata, and the errors and their messages: [SuperKernel Metadata](https://github.com/super-kernel/.github/blob/main/docs/components/metadata.md).
+The developer documentation describes every lookup with complete examples, the generated files and how to ship them, publishing metadata, and the errors and their messages: [SuperKernel Metadata](https://github.com/super-kernel/.github/blob/main/docs/en/components/metadata.md).
 
 ## License
 
