@@ -15,6 +15,11 @@ use function realpath;
 use function str_replace;
 use function str_starts_with;
 
+/**
+ * Provides the vendor directory of the running project.
+ *
+ * DI discovers it through #[FactoryProvider]; call it directly to bootstrap without a container.
+ */
 #[FactoryProvider(VendorDirInterface::class)]
 final readonly class VendorDirProvider
 {

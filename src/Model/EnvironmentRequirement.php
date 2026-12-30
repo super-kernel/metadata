@@ -6,6 +6,9 @@ namespace SuperKernel\Metadata\Model;
 
 use SuperKernel\Contract\EnvironmentRequirementInterface;
 
+/**
+ * A PHP or extension requirement that an installed package declares, and whether only for development.
+ */
 final readonly class EnvironmentRequirement implements EnvironmentRequirementInterface
 {
     public function __construct(

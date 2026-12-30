@@ -12,6 +12,11 @@ use SuperKernel\Metadata\Path\BasePath;
 use SuperKernel\Metadata\Path\PathResolver;
 use SuperKernel\Metadata\Storage\BuildStampStorage;
 
+/**
+ * Provides the project directory of the last `skernel build`.
+ *
+ * DI discovers it through #[FactoryProvider]; call it directly to bootstrap without a container.
+ */
 #[FactoryProvider(BasePathInterface::class)]
 final readonly class BasePathProvider
 {

@@ -16,6 +16,11 @@ use SuperKernel\Metadata\Storage\PackageRecordStorage;
 use function hash_equals;
 use function sprintf;
 
+/**
+ * Provides the installed packages and class maps of the last `skernel build`.
+ *
+ * DI discovers it through #[FactoryProvider]; call it directly to bootstrap without a container.
+ */
 #[FactoryProvider(PackageManagerInterface::class)]
 final readonly class PackageManagerProvider
 {
