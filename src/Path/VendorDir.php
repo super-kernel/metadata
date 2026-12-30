@@ -6,6 +6,9 @@ namespace SuperKernel\Metadata\Path;
 
 use SuperKernel\Contract\VendorDirInterface;
 
+/**
+ * The vendor directory from which the project metadata is read.
+ */
 final readonly class VendorDir implements VendorDirInterface
 {
     /**

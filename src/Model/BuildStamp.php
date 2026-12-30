@@ -25,6 +25,10 @@ use const JSON_UNESCAPED_UNICODE;
 /**
  * Records which protocol, SKERNEL version, and `composer.lock` produced the generated metadata, and where the
  * project root lies relative to the vendor directory.
+ *
+ * Only the Metadata component reads and writes the stamp; the providers return the values it carries.
+ *
+ * @internal
  */
 final readonly class BuildStamp
 {

@@ -12,6 +12,10 @@ use function array_values;
 use function str_contains;
 use function usort;
 
+/**
+ * One installed package restored from the build records: its name, version, reference, class map, and environment
+ * requirements.
+ */
 final readonly class Package implements PackageMetadataInterface
 {
     /** @var list<EnvironmentRequirement> */
