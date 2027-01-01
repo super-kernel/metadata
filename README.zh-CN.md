@@ -73,7 +73,7 @@ var_dump($packages->root()->locatedPath() === (string) $basePath);
 
 ```bash
 skernel build
-php bin/packages.php
+skernel php bin/packages.php
 ```
 
 它会打印：
