@@ -73,7 +73,7 @@ Build the project and run the script:
 
 ```bash
 skernel build
-php bin/packages.php
+skernel php bin/packages.php
 ```
 
 It prints:
