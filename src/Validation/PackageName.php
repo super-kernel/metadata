@@ -13,12 +13,9 @@ use function preg_match;
  */
 final class PackageName
 {
-    private const string PACKAGE_PATTERN = '~\\A[a-z0-9](?:[_.-]?[a-z0-9]+)*'
-        . '/[a-z0-9](?:(?:[_.]|-{1,2})?[a-z0-9]+)*\\z~';
+    private const string PACKAGE_PATTERN = '~\\A[a-z0-9](?:[_.-]?[a-z0-9]+)*/[a-z0-9](?:(?:[_.]|-{1,2})?[a-z0-9]+)*\\z~';
 
-    private const string PLATFORM_PATTERN = '~\\A(?:php(?:-64bit|-ipv6|-zts|-debug)?|hhvm'
-        . '|(?:ext|lib)-[a-z0-9](?:[_.-]?[a-z0-9]+)*'
-        . '|composer(?:-(?:plugin|runtime)-api)?)\\z~';
+    private const string PLATFORM_PATTERN = '~\\A(?:php(?:-64bit|-ipv6|-zts|-debug)?|hhvm|(?:ext|lib)-[a-z0-9](?:[_.-]?[a-z0-9]+)*|composer(?:-(?:plugin|runtime)-api)?)\\z~';
 
     public static function isPackage(string $name): bool
     {
